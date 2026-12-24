@@ -1,0 +1,84 @@
+{
+ "number": 5,
+ "slug": "who-lives-in-a-tumor",
+ "title": "Who lives in a tumor",
+ "dek": "A tumor is a place as much as a cell type. Learn its regions and residents, and every later cell will have an address.",
+ "module": "reading-tissue",
+ "key_idea": "A carcinoma is a mix of tumor nests and stroma, and the stroma holds the vessels, fibroblasts, matrix and most immune cells. Where a cell sits, in a nest or in stroma, at the margin or in the core, is part of what it means.",
+ "sections": [
+  {"heading": "More than cancer cells",
+   "body": [
+    "Cancer cells do not grow alone. They share the tumor with blood vessels, fibroblasts, immune cells and the matrix between them. Together, these surroundings are called the **tumor microenvironment**. In some carcinomas the cancer cells are outnumbered.",
+    "With rare exceptions, the resident cells are not descended from the cancer cells. They are the body's own non-cancer cells, already there or drawn in from the blood, that respond to signals from the tumor and send signals back. Pathologists have long compared a tumor to a wound that does not heal: it switches on the same repair program, with new vessels, new matrix and incoming immune cells, but the program never ends."
+   ]},
+  {"heading": "The two compartments",
+   "body": [
+    "**Tumor nests** are the epithelial part: groups of cancer cells in contact with each other. They may be round islands, thin cords, glands or broad sheets. Vessels usually run around nests, not through them.",
+    "**Tumor stroma** is everything between the nests. It holds four main kinds of resident.",
+    {"list": [
+     "**Fibroblasts.** In a tumor they are called cancer-associated fibroblasts, or **CAFs**. Many are activated: they multiply, contract and make matrix.",
+     "**Matrix.** Collagen fibers are the bulk of it. They give stiffness, guide or block moving cells, and store growth factors, proteins that tell cells to grow.",
+     "**Vessels.** Endothelial cells form the tube and pericytes wrap it. Tumor vessels are often crooked, leaky and unevenly spaced. Lymphatic vessels are present too, mostly near the edge.",
+     "**Immune cells.** T cells, B cells, plasma cells, macrophages and others. The next lesson sorts them out."
+    ]},
+    "Immune cells are found in both compartments, but usually more in the stroma. One that has entered a nest can touch cancer cells directly. One in the stroma is close, but may be separated from them by matrix. That is why the two are counted separately."
+   ]},
+  {"heading": "Margin and core",
+   "body": [
+    "The second way to divide a tumor is from outside to inside.",
+    "The **invasive margin** is the zone where the tumor meets the tissue around it. Tumor cells are pushing into fat, normal ducts or alveoli there, and immune cells often gather in it. The **tumor core**, or tumor center, is the area inside the margin. It has nests and stroma of its own.",
+    "The margin has no natural width. Many studies use a band about 1 mm wide centered on the tumor border, but that is a convention. State the width you used.",
+    "Do not confuse it with the **surgical margin**, which is the cut edge of the tissue the surgeon removed. When a report says the margins are negative, no tumor was found at that cut edge. It says nothing about immune cells."
+   ]},
+  {"heading": "Distance from a vessel",
+   "body": [
+    "Oxygen reaches cells by diffusing out of capillaries, and most cells need one within roughly 100 to 200 micrometers. Tumors often outgrow this supply. Cells far from a working vessel become short of oxygen, a state called **hypoxia**, and may die in large patches. Such a patch of dead tissue is **necrosis**.",
+    "Necrosis is common in fast-growing tumors, including many triple-negative breast cancers. It is often in the core, but not only there, because what counts is distance from a working vessel, not distance from the edge."
+   ]},
+  {"heading": "Every tumor draws its own map",
+   "body": [
+    "The plan varies. Some breast cancers push outward with a smooth border and little stroma inside. Others send thin cords, or even single cells, through dense collagen. In the lung, some adenocarcinomas spread along existing alveolar walls, and the stroma there is mostly the lung's own thin walls.",
+    "Normal structures also get trapped. You may find a healthy duct or a few intact alveoli well inside the tumor border. They are neighbors, not cancer."
+   ]}
+ ],
+ "figure": {"type": "layers", "title": "A path from the tissue outside to the tumor core",
+  "items": [
+   {"glyph": "adipocyte", "name": "Surrounding tissue", "note": "Fat and normal ducts in the breast. Alveoli and airways in the lung.", "markers": ["PLIN1"]},
+   {"glyph": "tcell", "name": "Invasive margin", "note": "Tumor meets normal tissue. Immune cells often collect here.", "markers": ["CD3E", "PTPRC"]},
+   {"glyph": "fibroblast", "name": "Core: stroma", "note": "CAFs, collagen, vessels and most of the core's immune cells. It weaves between the nests.", "markers": ["COL1A1", "PECAM1", "CD68"]},
+   {"glyph": "tumor", "name": "Core: tumor nest", "note": "Cancer cells in contact, with a few immune cells among them.", "markers": ["EPCAM", "KRT8"]},
+   {"glyph": "macrophage", "name": "Core: necrosis", "note": "Dead tissue far from a working vessel. Neutrophils and macrophages may move in to clear it."}
+  ]},
+ "on_your_slide": [
+  "Give every cell two labels before asking who is near whom: its compartment (nest or stroma) and its zone (margin, core or outside). Draw nests from keratin or EPCAM, then draw the tumor border around the whole mass. Report cells per square millimeter of each region, not only fractions, because regions differ greatly in area and crowding.",
+  "Four things will fool you. Keratin also draws normal ducts, alveoli and carcinoma in situ, so confirm that a nest is invasive tumor. Necrosis gives poor RNA and sticky background staining, so mask it. A needle biopsy or a tissue microarray spot (a small punch of tissue) may contain no margin at all, so its immune counts do not compare directly with a whole section. And a section is flat: nests that look separate may join above or below it."
+ ],
+ "markers": [
+  {"name": "Keratin 8", "gene": "KRT8", "marks": "Simple epithelium and most adenocarcinomas", "watch_out": "Also in normal ducts and alveoli. Weaker in some squamous and poorly differentiated tumors."},
+  {"name": "PDGF receptor beta", "gene": "PDGFRB", "marks": "Fibroblasts and pericytes", "watch_out": "Does not separate the two by itself, and vessel smooth muscle has it too. Look for a vessel beside the cell."},
+  {"name": "Fibronectin", "gene": "FN1", "marks": "Matrix that is being built or repaired", "watch_out": "Made by fibroblasts, but also by macrophages, endothelium and some tumor cells. It is in blood plasma too."},
+  {"name": "CD3", "gene": "CD3E", "marks": "T cells, in nests or stroma", "watch_out": "Lower RNA than many markers, so a T cell can read as zero. NK cells can carry some CD3E."},
+  {"name": "CD68", "gene": "CD68", "marks": "Macrophages", "watch_out": "A protein of lysosomes, the cell's digestive sacs. Some other immune cells, fibroblasts and tumor cells have it."},
+  {"name": "Perilipin 1", "gene": "PLIN1", "marks": "Fat cells, usually a sign of the tissue outside or just at the margin", "watch_out": "Fat cells are mostly one large droplet, so segmentation often misses them."}
+ ],
+ "cards": [
+  {"q": "What is the tumor microenvironment?", "a": "The surroundings of the cancer cells: stromal cells, vessels, immune cells, matrix and the signals among them."},
+  {"q": "What is a tumor nest?", "a": "A group of cancer cells in contact with each other, surrounded by stroma."},
+  {"q": "What does CAF stand for?", "a": "Cancer-associated fibroblast: a fibroblast living in a tumor, often activated and making matrix."},
+  {"q": "In which compartment are most immune cells of a carcinoma usually found?", "a": "The stroma, with fewer inside the nests."},
+  {"q": "Invasive margin or surgical margin: which one is made by the surgeon?", "a": "The surgical margin. The invasive margin is where the tumor meets the surrounding tissue."},
+  {"q": "About how close to a capillary do most cells need to be?", "a": "Within roughly 100 to 200 micrometers, the distance oxygen can diffuse in tissue."},
+  {"q": "Why does necrosis appear inside many tumors?", "a": "Cells too far from a working vessel run out of oxygen and nutrients and die."}
+ ],
+ "quiz": [
+  {"q": "A T cell lies among collagen fibers between two islands of keratin-positive tumor cells, deep inside the tumor. Which address is right?", "options": ["Margin, nest", "Core, nest", "Core, stroma", "Margin, stroma"], "answer": 2, "why": "Deep inside means core. Collagen between the islands is stroma, even though tumor cells are close on both sides."},
+  {"q": "A pathology report says the margins are negative. What does that mean?", "options": ["No tumor was found at the cut edge of the specimen", "No immune cells were found at the tumor border", "The tumor has not invaded the stroma", "The tumor has no necrosis"], "answer": 0, "why": "In a surgical report, the margin is the edge of the removed tissue. The invasive margin is a different thing, a zone of the tumor itself."},
+  {"q": "Which is the best explanation for a patch of necrosis near the edge of a tumor?", "options": ["Necrosis marks the start of every invasive margin", "Fibroblasts turn into dead tissue when activated", "The patch must be normal tissue", "The cells there were too far from a working vessel"], "answer": 3, "why": "Oxygen supply depends on distance from a working vessel, so necrosis can appear near the edge as well as in the center."},
+  {"q": "Which of these is normally part of the tumor stroma?", "options": ["Cancer cells in a solid sheet", "Pericytes around a capillary", "Mucin inside a tumor gland", "Cancer cells forming a cord"], "answer": 1, "why": "Vessels and the pericytes around them run in the stroma. Sheets, cords and glands are all forms of tumor nest."},
+  {"q": "You compare a needle biopsy with a whole tumor section and find fewer T cells per square millimeter in the biopsy. What should you check first?", "options": ["Whether the patient has a sarcoma", "Whether the T cells are really pericytes", "Whether the biopsy includes any invasive margin", "Whether the collagen is type I"], "answer": 2, "why": "Immune cells often gather at the margin. A small sample from the core can miss that zone, so the difference may come from sampling."}
+ ],
+ "read_more": [
+  {"book": "Weinberg, The Biology of Cancer", "topic": "Dialogue between tumor and stroma: heterotypic interactions, wound healing and angiogenesis"},
+  {"book": "Robbins and Cotran, Pathologic Basis of Disease", "topic": "Neoplasia: tumor stroma, desmoplasia and the tumor microenvironment"}
+ ]
+}

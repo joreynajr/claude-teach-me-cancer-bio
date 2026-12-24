@@ -1,0 +1,470 @@
+{
+ "modules": [
+  {
+   "id": "reading-tissue",
+   "title": "Reading tissue",
+   "blurb": "What organs are made of, and how a tumor breaks the plan",
+   "lessons": [
+    {
+     "number": 1,
+     "title": "Four tissues build every organ",
+     "focus": "Epithelium, connective tissue, muscle, nerve; parenchyma and stroma; how many tissues are in a lung and a breast"
+    },
+    {
+     "number": 2,
+     "title": "A walk through the breast",
+     "focus": "Lobules, terminal duct lobular unit, ducts; luminal and myoepithelial layers, basement membrane, intralobular and interlobular stroma, fat"
+    },
+    {
+     "number": 3,
+     "title": "A walk through the lung",
+     "focus": "Bronchus to bronchiole to alveolus; ciliated, goblet, basal, club cells; type I and II pneumocytes; alveolar macrophages; how the wall changes on the way down"
+    },
+    {
+     "number": 4,
+     "title": "From normal to invasive",
+     "focus": "Hyperplasia, atypia, in situ, invasion; what crossing the basement membrane means; adenocarcinoma, squamous, sarcoma naming; grade and stage"
+    },
+    {
+     "number": 5,
+     "title": "Who lives in a tumor",
+     "focus": "The tumor microenvironment as a map: tumor nests, stroma, vessels, immune cells, matrix; tumor core, invasive margin"
+    },
+    {
+     "number": 6,
+     "title": "The immune family tree",
+     "focus": "Stem cell to myeloid and lymphoid lines; innate and adaptive; CD numbers; the first gates used to name immune cells"
+    },
+    {
+     "number": 7,
+     "title": "Triple-negative breast cancer, defined",
+     "focus": "ER, PR, HER2 and what the absence means; how receptor status is called; TNBC as a group of diseases; basal-like overlap; why it is studied with immune cells"
+    }
+   ]
+  },
+  {
+   "id": "lymphocytes",
+   "title": "T cells, B cells and NK cells",
+   "blurb": "The lymphocytes you will count in every tumor",
+   "lessons": [
+    {
+     "number": 8,
+     "title": "What a T cell is",
+     "focus": "TCR, CD3, thymus, CD4 and CD8 lineages, naive to effector to memory"
+    },
+    {
+     "number": 9,
+     "title": "MHC: how cells show their contents",
+     "focus": "Class I and II, peptide presentation, HLA genes, beta-2 microglobulin loss"
+    },
+    {
+     "number": 10,
+     "title": "How a CD8 T cell kills",
+     "focus": "Immune synapse, perforin, granzyme B, Fas, interferon gamma"
+    },
+    {
+     "number": 11,
+     "title": "Three signals to start a T cell",
+     "focus": "TCR, CD28 and B7, cytokines; anergy; lymph node priming"
+    },
+    {
+     "number": 12,
+     "title": "CD4 helpers and their flavors",
+     "focus": "Th1, Th2, Th17, Tfh; cytokines and transcription factors"
+    },
+    {
+     "number": 13,
+     "title": "Regulatory T cells",
+     "focus": "FOXP3, CD25, CTLA-4, IL-10; why tumors gather them"
+    },
+    {
+     "number": 14,
+     "title": "PD-1, PD-L1 and the brakes",
+     "focus": "Checkpoints as normal safety; how tumors use them; what blocking antibodies do; PD-L1 on tumor and immune cells"
+    },
+    {
+     "number": 15,
+     "title": "T cell exhaustion",
+     "focus": "Chronic antigen, PD-1, TIM-3, LAG-3, TOX, TCF1 progenitors; exhausted is not dead"
+    },
+    {
+     "number": 16,
+     "title": "B cells and plasma cells",
+     "focus": "CD20, CD19, CD79A, CD138, antibody classes; B cells in tumors"
+    },
+    {
+     "number": 17,
+     "title": "Tertiary lymphoid structures",
+     "focus": "Lymph node look-alikes in tumors: B zone, T zone, HEVs, follicular dendritic cells, CXCL13"
+    },
+    {
+     "number": 18,
+     "title": "NK cells and missing self",
+     "focus": "CD56, NKG2A, KIR, NKG2D, ADCC; how they differ from CD8 T cells"
+    },
+    {
+     "number": 19,
+     "title": "Reading lymphocytes on one slide",
+     "focus": "Recap: phenotyping logic, common mix-ups, segmentation spillover"
+    }
+   ]
+  },
+  {
+   "id": "myeloid",
+   "title": "Myeloid cells",
+   "blurb": "Macrophages, dendritic cells and neutrophils",
+   "lessons": [
+    {
+     "number": 20,
+     "title": "Macrophages: residents and recruits",
+     "focus": "Yolk sac and monocyte origins, CD68, CD163, alveolar macrophages, phagocytosis"
+    },
+    {
+     "number": 21,
+     "title": "Tumor-associated macrophages",
+     "focus": "M1 and M2 as ends of a range; SPP1, C1QC, TREM2, FOLR2 states; what TAMs do for tumors"
+    },
+    {
+     "number": 22,
+     "title": "Monocytes",
+     "focus": "CD14 and CD16 subsets, CCL2-CCR2 recruitment, what they become"
+    },
+    {
+     "number": 23,
+     "title": "Dendritic cells",
+     "focus": "cDC1, cDC2, pDC, LAMP3 mature DCs; cross-presentation"
+    },
+    {
+     "number": 24,
+     "title": "Neutrophils",
+     "focus": "Granules, NETs, short life, why spatial assays under-detect them"
+    },
+    {
+     "number": 25,
+     "title": "Myeloid-derived suppressor cells",
+     "focus": "What the name means, arginase, ROS, and why MDSC is a state"
+    },
+    {
+     "number": 26,
+     "title": "Mast cells and eosinophils",
+     "focus": "Granules, tryptase, KIT, IgE; where they sit in lung and breast"
+    },
+    {
+     "number": 27,
+     "title": "Reading myeloid cells on one slide",
+     "focus": "Recap: CD68 traps, macrophage versus DC, shape and segmentation problems"
+    }
+   ]
+  },
+  {
+   "id": "stroma",
+   "title": "Fibroblasts, matrix and vessels",
+   "blurb": "The part of the tumor that is not tumor",
+   "lessons": [
+    {
+     "number": 28,
+     "title": "Fibroblasts at rest",
+     "focus": "What they make, vimentin, PDGFRA, DCN, tissue differences"
+    },
+    {
+     "number": 29,
+     "title": "How a fibroblast is activated",
+     "focus": "Wound healing, TGF-beta, myofibroblasts, alpha-SMA, FAP"
+    },
+    {
+     "number": 30,
+     "title": "Cancer-associated fibroblasts",
+     "focus": "myCAF, iCAF, apCAF; origins; markers and their limits"
+    },
+    {
+     "number": 31,
+     "title": "Collagen and the extracellular matrix",
+     "focus": "Fibrillar collagens, fibronectin, proteoglycans, LOX, MMPs"
+    },
+    {
+     "number": 32,
+     "title": "The basement membrane up close",
+     "focus": "Collagen IV, laminin, integrins, hemidesmosomes"
+    },
+    {
+     "number": 33,
+     "title": "When stroma keeps T cells out",
+     "focus": "Inflamed, excluded and desert tumors; physical and chemical barriers"
+    },
+    {
+     "number": 34,
+     "title": "Blood vessels in normal tissue",
+     "focus": "Endothelium, pericytes, smooth muscle, arterioles, capillaries, venules; CD31"
+    },
+    {
+     "number": 35,
+     "title": "Tumor angiogenesis",
+     "focus": "VEGF, leaky vessels, poor pericyte cover, normalization"
+    },
+    {
+     "number": 36,
+     "title": "Lymphatic vessels",
+     "focus": "LYVE1, PDPN, PROX1; drainage, nodes, spread"
+    },
+    {
+     "number": 37,
+     "title": "Fat cells in the breast tumor",
+     "focus": "Adipocytes, PLIN1, lipids, adipokines, cancer-associated adipocytes"
+    },
+    {
+     "number": 38,
+     "title": "Nerves in and around tumors",
+     "focus": "Schwann cells, S100B, perineural invasion"
+    },
+    {
+     "number": 39,
+     "title": "Reading stroma on one slide",
+     "focus": "Recap: SMA has four meanings; telling CAF, pericyte, myoepithelium and smooth muscle apart"
+    }
+   ]
+  },
+  {
+   "id": "cancer-proteins",
+   "title": "Proteins that drive cancer",
+   "blurb": "The names in every panel and what they do",
+   "lessons": [
+    {
+     "number": 40,
+     "title": "Oncogenes and tumor suppressors",
+     "focus": "Gas pedals and brakes, gain and loss, two hits, drivers and passengers"
+    },
+    {
+     "number": 41,
+     "title": "The cell cycle and Ki-67",
+     "focus": "G1, S, G2, M; cyclins and CDKs; what Ki-67 means; PCNA"
+    },
+    {
+     "number": 42,
+     "title": "RB: the gate into S phase",
+     "focus": "RB1, E2F, CDK4/6, cyclin D, p16"
+    },
+    {
+     "number": 43,
+     "title": "p53: the damage responder",
+     "focus": "TP53, MDM2, p21, mutant p53 staining patterns"
+    },
+    {
+     "number": 44,
+     "title": "Receptor tyrosine kinases and EGFR",
+     "focus": "Ligand, dimer, phosphorylation; EGFR in lung and in TNBC"
+    },
+    {
+     "number": 45,
+     "title": "HER2",
+     "focus": "ERBB2, amplification, HER3 partner, IHC and ISH"
+    },
+    {
+     "number": 46,
+     "title": "KRAS and the MAPK pathway",
+     "focus": "GTP switch, RAF, MEK, ERK, phospho-ERK"
+    },
+    {
+     "number": 47,
+     "title": "PI3K, AKT, mTOR and PTEN",
+     "focus": "Growth and metabolism signaling; PIK3CA; PTEN loss"
+    },
+    {
+     "number": 48,
+     "title": "MYC",
+     "focus": "A transcription factor that amplifies growth; amplification; proliferation and biosynthesis"
+    },
+    {
+     "number": 49,
+     "title": "BRCA1, BRCA2 and DNA repair",
+     "focus": "Homologous recombination, PARP, synthetic lethality"
+    },
+    {
+     "number": 50,
+     "title": "Apoptosis and how cancers dodge it",
+     "focus": "BCL2 family, caspases, cleaved caspase-3, necrosis versus apoptosis"
+    },
+    {
+     "number": 51,
+     "title": "E-cadherin, EMT and cell shape",
+     "focus": "Junctions, CDH1, vimentin, SNAI, ZEB; partial EMT"
+    },
+    {
+     "number": 52,
+     "title": "Hypoxia and HIF-1",
+     "focus": "VHL, HIF1A, CA9, VEGF, distance from vessels"
+    },
+    {
+     "number": 53,
+     "title": "Tumor metabolism",
+     "focus": "Aerobic glycolysis, lactate, glutamine, effects on T cells"
+    }
+   ]
+  },
+  {
+   "id": "breast",
+   "title": "Breast cancer in depth",
+   "blurb": "Subtypes, precursors and TNBC",
+   "lessons": [
+    {
+     "number": 54,
+     "title": "Hormone receptors ER and PR",
+     "focus": "Nuclear receptors, ESR1, PGR, luminal cancers"
+    },
+    {
+     "number": 55,
+     "title": "The breast cancer subtypes",
+     "focus": "Luminal A and B, HER2-enriched, basal-like; clinical groups versus expression groups"
+    },
+    {
+     "number": 56,
+     "title": "Ductal, lobular and special types",
+     "focus": "IDC, ILC and CDH1 loss, metaplastic, mucinous"
+    },
+    {
+     "number": 57,
+     "title": "DCIS and the myoepithelial layer",
+     "focus": "Architecture, myoepithelial loss, calling invasion with p63 and SMMHC"
+    },
+    {
+     "number": 58,
+     "title": "Inside TNBC: the subtypes",
+     "focus": "BL1, BL2, mesenchymal, LAR; androgen receptor"
+    },
+    {
+     "number": 59,
+     "title": "Basal-like and BRCA1",
+     "focus": "KRT5, KRT14, KRT17, EGFR; luminal progenitor origin"
+    },
+    {
+     "number": 60,
+     "title": "TILs in TNBC",
+     "focus": "Stromal and intratumoral TILs, how they are scored, what they mean"
+    },
+    {
+     "number": 61,
+     "title": "The TNBC neighborhood",
+     "focus": "TAMs, CAFs, TLS, necrosis, hypoxia, margins"
+    },
+    {
+     "number": 62,
+     "title": "How TNBC is treated, by mechanism",
+     "focus": "Chemotherapy, checkpoint inhibitors, PARP inhibitors, antibody-drug conjugates and TROP2"
+    },
+    {
+     "number": 63,
+     "title": "Reading a TNBC slide",
+     "focus": "Recap: a panel and a workflow from tissue to neighborhoods"
+    }
+   ]
+  },
+  {
+   "id": "lung",
+   "title": "Lung cancer in depth",
+   "blurb": "Types, drivers and neighborhoods",
+   "lessons": [
+    {
+     "number": 64,
+     "title": "The four big lung cancers",
+     "focus": "Adenocarcinoma, squamous, small cell, large cell; TTF-1, NAPSA, p40, CK5/6, neuroendocrine markers"
+    },
+    {
+     "number": 65,
+     "title": "Lung adenocarcinoma and its patterns",
+     "focus": "Lepidic, acinar, papillary, micropapillary, solid; precursors AAH and AIS"
+    },
+    {
+     "number": 66,
+     "title": "Squamous carcinoma of the lung",
+     "focus": "Smoking, metaplasia, SOX2, TP63, keratin pearls"
+    },
+    {
+     "number": 67,
+     "title": "Small cell lung cancer",
+     "focus": "Neuroendocrine, TP53 and RB1 loss, ASCL1, NEUROD1, POU2F3"
+    },
+    {
+     "number": 68,
+     "title": "Driver genes in lung adenocarcinoma",
+     "focus": "EGFR, KRAS, ALK, ROS1, MET, RET, BRAF; mutual exclusivity"
+    },
+    {
+     "number": 69,
+     "title": "STK11, KEAP1 and cold tumors",
+     "focus": "LKB1, NRF2, immune-poor lungs"
+    },
+    {
+     "number": 70,
+     "title": "Tobacco, mutations and neoantigens",
+     "focus": "Mutational signatures, tumor mutational burden, neoantigens"
+    },
+    {
+     "number": 71,
+     "title": "The lung tumor neighborhood",
+     "focus": "Alveolar macrophages, TAMs, TLS, spread through air spaces, hilar nodes"
+    },
+    {
+     "number": 72,
+     "title": "Reading a lung cancer slide",
+     "focus": "Recap: normal remnants, tumor patterns, a panel"
+    }
+   ]
+  },
+  {
+   "id": "conversations",
+   "title": "How cells talk in tumors",
+   "blurb": "Signals, neighborhoods and spread",
+   "lessons": [
+    {
+     "number": 73,
+     "title": "Ligands, receptors and distance",
+     "focus": "Juxtacrine, paracrine, autocrine, endocrine; what proximity can and cannot show"
+    },
+    {
+     "number": 74,
+     "title": "Chemokines: the traffic signs",
+     "focus": "CXCL9/10-CXCR3, CXCL12-CXCR4, CCL2-CCR2, CCL19/21-CCR7, CXCL13-CXCR5"
+    },
+    {
+     "number": 75,
+     "title": "Interferon gamma: friend and foe",
+     "focus": "JAK-STAT, MHC up, PD-L1 up, adaptive resistance"
+    },
+    {
+     "number": 76,
+     "title": "TGF-beta: one signal, two faces",
+     "focus": "SMADs, growth arrest, EMT, CAFs, immune suppression"
+    },
+    {
+     "number": 77,
+     "title": "Neighborhoods and niches",
+     "focus": "Cellular neighborhoods as biology: hypoxic, perivascular, immune, stromal"
+    },
+    {
+     "number": 78,
+     "title": "Metastasis, step by step",
+     "focus": "Invasion, intravasation, survival, arrest, colonization; organ preference"
+    },
+    {
+     "number": 79,
+     "title": "Lymph nodes and first spread",
+     "focus": "Node anatomy, subcapsular sinus, sentinel nodes"
+    },
+    {
+     "number": 80,
+     "title": "Brain, bone, liver and lung as soil",
+     "focus": "What each organ offers; TNBC and lung patterns"
+    },
+    {
+     "number": 81,
+     "title": "Tumor evolution",
+     "focus": "Clones, subclones, selection, spatial heterogeneity"
+    },
+    {
+     "number": 82,
+     "title": "The hallmarks of cancer, revisited",
+     "focus": "Recap of the course through the hallmarks"
+    }
+   ]
+  }
+ ]
+}

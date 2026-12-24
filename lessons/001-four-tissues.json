@@ -1,0 +1,79 @@
+{
+ "number": 1,
+ "slug": "four-tissues",
+ "title": "Four tissues build every organ",
+ "dek": "An organ is a team of tissues. Learn the four kinds and you can start to read any slide, from lung to breast.",
+ "module": "reading-tissue",
+ "key_idea": "There are only four basic tissue types: epithelial, connective, muscle and nervous. Organs differ in how they arrange them, and most cancers in adults begin in just one, the epithelium.",
+ "sections": [
+  {"heading": "Cells, tissues, organs",
+   "body": [
+    "A **tissue** is a group of cells, plus the material between them, working together on a job. An **organ** is two or more tissues combined into a structure with a bigger job. So the lung is not a tissue. It is an organ made of many tissues, and one slide of it shows several at once.",
+    "Histology books sort all of them into four basic types. Each has many varieties, but the four are enough to orient yourself in any organ."
+   ]},
+  {"heading": "The four types",
+   "body": [
+    {"list": [
+     "**Epithelial tissue** covers surfaces, lines tubes and forms glands. Its cells pack tightly, with almost nothing between them, and sit on a thin protein sheet called the **basement membrane**. It normally contains no blood vessels.",
+     "**Connective tissue** supports and connects. Its cells are spread out in an **extracellular matrix**, the proteins and sugars they secrete, such as collagen. **Fibroblasts**, the main makers of collagen, belong here. So do fat, cartilage and bone and, by convention, blood.",
+     "**Muscle tissue** contracts. Skeletal muscle moves the body, cardiac muscle pumps the heart, and smooth muscle squeezes tubes such as airways and arteries.",
+     "**Nervous tissue** carries signals. In most organs you see it mainly as small nerve bundles, and only rarely as neurons with their cell bodies."
+    ]},
+    "Immune cells are not a fifth type. Histology books group them with blood and connective tissue. Most come from bone marrow, travel in blood, and settle in connective tissue. A few live within the epithelium itself."
+   ]},
+  {"heading": "One organ, many tissues",
+   "body": [
+    "Two more words help. The **parenchyma** is the part that does the organ's special job. The **stroma** is the support around it: connective tissue, vessels and nerves.",
+    "In the **breast**, the parenchyma is a branching tree of epithelial ducts and lobules that can make and carry milk. The stroma is fibrous connective tissue and a great deal of fat. The large chest muscle lies behind the breast and is not part of it.",
+    "In the **lung**, the parenchyma is the gas-exchanging region, made of millions of tiny air sacs called alveoli. The airways that feed them are lined by epithelium and wrapped in smooth muscle, and the larger ones are held open by cartilage. Elastic connective tissue helps the whole organ spring back after each breath.",
+    "So how many tissues does an organ have? Usually all four basic types, in very different amounts and arrangements."
+   ]},
+  {"heading": "Why cancer names follow tissue",
+   "body": [
+    "A cancer is named for the kind of cell it resembles, which usually points to where it began. A **carcinoma** comes from epithelium. A **sarcoma** comes from connective tissue or muscle. **Lymphomas** and **leukemias** come from blood-forming and immune cells.",
+    "Most adult cancers are carcinomas, including nearly all breast and lung cancers. Many epithelia renew themselves throughout life, and those that line surfaces are exposed to the outside world. Both raise the chance of harmful mutations.",
+    "This gives you the basic layout of a carcinoma slide: islands of abnormal epithelium inside a connective tissue stroma, with vessels and immune cells moving through it. Most of this course is about what happens between those two compartments."
+   ]}
+ ],
+ "figure": {"type": "cast", "title": "The four basic tissues, and the visitors",
+  "items": [
+   {"glyph": "columnar", "name": "Epithelial", "note": "Tight sheets on a basement membrane. Lines, covers, secretes.", "markers": ["EPCAM", "KRT8"]},
+   {"glyph": "fibroblast", "name": "Connective", "note": "Scattered cells in matrix they made themselves.", "markers": ["COL1A1", "VIM"]},
+   {"glyph": "muscle", "name": "Muscle", "note": "Long cells packed with contractile protein.", "markers": ["DES", "ACTA2"]},
+   {"glyph": "nerve", "name": "Nervous", "note": "Bundles of axons (nerve fibers) with their support cells, called Schwann cells.", "markers": ["S100B"]},
+   {"glyph": "tcell", "name": "Immune cells", "note": "Not a basic tissue type. Most arrive by blood and settle in stroma.", "markers": ["PTPRC"]}
+  ]},
+ "on_your_slide": [
+  "Before clustering anything, split the slide into epithelium and stroma. **Keratins**, also called cytokeratins, are the structural proteins of epithelial cells, and a **pan-cytokeratin** stain detects many of them at once. That stain, or an EPCAM signal, draws the epithelial islands, and nearly everything between them is stroma. Many spatial questions, such as whether T cells reach the tumor or stay outside it, depend on that one boundary.",
+  "Two things will fool you. Blood vessels are lined by **endothelium**, a flat sheet of cells. Histology books class it as an epithelium, but it is usually negative for keratins and positive for CD31, so on your slide it counts as stroma. And alpha-smooth muscle actin is not only a muscle marker: it also appears in myoepithelial cells (the contractile outer layer of breast ducts), in pericytes (support cells wrapped around small vessels) and in activated fibroblasts."
+ ],
+ "markers": [
+  {"name": "Pan-cytokeratin", "gene": "KRT family", "marks": "Epithelial cells and the carcinomas that come from them", "watch_out": "A cocktail of several keratins. Some carcinomas that no longer resemble normal epithelium lose part of the signal."},
+  {"name": "EpCAM", "gene": "EPCAM", "marks": "The surface of most glandular and other simple epithelia", "watch_out": "Weak or absent in normal squamous epithelium."},
+  {"name": "Vimentin", "gene": "VIM", "marks": "Fibroblasts, endothelium, immune cells", "watch_out": "Broad. Carcinoma cells can switch it on too."},
+  {"name": "Collagen I", "gene": "COL1A1", "marks": "Fibroblasts by RNA, matrix fibers by protein", "watch_out": "RNA shows who is making it. Protein shows where it has built up."},
+  {"name": "Alpha-SMA", "gene": "ACTA2", "marks": "Smooth muscle", "watch_out": "Also myoepithelium, pericytes and activated fibroblasts."},
+  {"name": "CD45", "gene": "PTPRC", "marks": "Nearly all immune cells", "watch_out": "Low or absent on many plasma cells, and absent on mature red cells."},
+  {"name": "CD31", "gene": "PECAM1", "marks": "Endothelium of blood vessels", "watch_out": "Also on platelets and, more weakly, on some immune cells."}
+ ],
+ "cards": [
+  {"q": "What are the four basic tissue types?", "a": "Epithelial, connective, muscle and nervous."},
+  {"q": "What does epithelium sit on?", "a": "The basement membrane, a thin sheet of matrix proteins that separates it from the stroma."},
+  {"q": "Parenchyma or stroma: which does the organ's special job?", "a": "The parenchyma. The stroma is the supporting connective tissue, vessels and nerves."},
+  {"q": "What fills the space between cells in connective tissue?", "a": "Extracellular matrix, such as collagen, secreted largely by fibroblasts."},
+  {"q": "Carcinoma, sarcoma, lymphoma: which comes from epithelium?", "a": "Carcinoma. Nearly all breast and lung cancers are carcinomas."},
+  {"q": "Name four kinds of cell that can stain for alpha-SMA.", "a": "Smooth muscle, myoepithelial cells, pericytes and activated fibroblasts."},
+  {"q": "Where do most tissue immune cells sit: epithelium or stroma?", "a": "Stroma, though some live within the epithelium."}
+ ],
+ "quiz": [
+  {"q": "You see tightly packed cells lining a tube, with almost no matrix between them, resting on a thin membrane. Which tissue is it?", "options": ["Connective tissue", "Epithelial tissue", "Nervous tissue", "Smooth muscle"], "answer": 1, "why": "Tight packing, very little matrix and a basement membrane underneath are the signature of epithelium."},
+  {"q": "In the breast, which of these belongs to the parenchyma?", "options": ["Fat between the lobes", "Collagen around the ducts", "The epithelium of ducts and lobules", "The chest muscle behind the breast"], "answer": 2, "why": "Ducts and lobules do the breast's special job, making and carrying milk. Fat and collagen are stroma, and the chest muscle is outside the organ."},
+  {"q": "A malignant tumor of fibroblasts would be called a:", "options": ["Sarcoma", "Carcinoma", "Lymphoma", "Leukemia"], "answer": 0, "why": "Fibroblasts are connective tissue cells, and cancers of connective tissue are sarcomas."},
+  {"q": "A cell in breast stroma is ACTA2 positive, keratin negative and wrapped around a small blood vessel. What is the best guess?", "options": ["Myoepithelial cell", "Skeletal muscle cell", "Luminal epithelial cell", "Pericyte"], "answer": 3, "why": "Pericytes hug small vessels and express ACTA2. Myoepithelial cells also express it, but they are keratin positive and sit in the wall of a duct or lobule."},
+  {"q": "Which single step best prepares a carcinoma slide for asking whether T cells reach the tumor?", "options": ["Count all nuclei on the slide", "Remove every vimentin-positive cell", "Separate epithelium from stroma with keratin or EPCAM", "Look only at regions that contain fat"], "answer": 2, "why": "Whether a T cell is inside a tumor island or outside it only has meaning once the epithelial boundary is drawn."}
+ ],
+ "read_more": [
+  {"book": "Junqueira's Basic Histology", "topic": "Introduction to tissues; epithelial tissue; connective tissue"},
+  {"book": "Weinberg, The Biology of Cancer", "topic": "The nature of cancer and how tumors are classified"}
+ ]
+}

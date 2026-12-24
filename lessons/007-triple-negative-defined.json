@@ -1,0 +1,84 @@
+{
+ "number": 7,
+ "slug": "triple-negative-defined",
+ "title": "Triple-negative breast cancer, defined",
+ "dek": "TNBC is named for three things it lacks. Learn what they are, how a lab decides they are missing, and what the name leaves out.",
+ "module": "reading-tissue",
+ "key_idea": "Triple-negative means an invasive breast cancer tested negative for ER, PR and HER2. It says what is missing, not what is there, so it gathers several different diseases under one name.",
+ "sections": [
+  {"heading": "The three receptors",
+   "body": [
+    "A **receptor** is a protein that receives a signal and passes it on. Guidelines call for testing three of them in every newly diagnosed invasive breast cancer.",
+    {"list": [
+     "**Estrogen receptor (ER)** binds the hormone estrogen. It works in the nucleus, where it turns genes on and off. Many breast cancers depend on it to grow.",
+     "**Progesterone receptor (PR)** does the same for progesterone. ER helps switch on the PR gene, so PR is also a sign that ER is working.",
+     "**HER2** sits in the cell membrane, where it pairs with related receptors and drives growth. No hormone of its own is known. In some breast cancers the gene is **amplified**, meaning copied many extra times, and the membrane is crowded with the protein."
+    ]},
+    "**Triple-negative breast cancer (TNBC)** is an invasive breast cancer that is negative for all three. It makes up about 10 to 15 percent of breast cancers."
+   ]},
+  {"heading": "How the call is made",
+   "body": [
+    "Pathologists use **immunohistochemistry (IHC)**, in which an antibody finds the protein in a tissue section and a colored product shows where it is.",
+    "ER and PR are read in the nuclei of invasive tumor cells. Under current guidelines, each is negative when fewer than 1 percent of those nuclei stain. ER staining in 1 to 10 percent is reported as ER low positive. These tumors are not triple-negative by the guideline, although many resemble TNBC in their biology.",
+    "HER2 is read at the membrane and scored 0, 1+, 2+ or 3+. A score of 0 or 1+ is negative, and 3+ is positive. A score of 2+ is uncertain, so the lab counts copies of the gene with **in situ hybridization (ISH)**, a probe that binds the DNA in the nucleus. If the gene is not amplified, the tumor is HER2 negative.",
+    "Negative therefore means below a cutoff. It does not promise zero molecules. A triple-negative tumor may still have weak HER2 staining (1+, or 2+ without amplification), a pattern now often called HER2-low."
+   ]},
+  {"heading": "What the absence means",
+   "body": [
+    "Drugs that block estrogen signaling need a tumor that relies on ER. The classic HER2 antibody drugs need a tumor with plenty of HER2. A tumor with neither gives those drugs little to act on. This is why the three tests are grouped, and why chemotherapy has long been central to treating TNBC.",
+    "As a group, these tumors tend to be high grade, meaning that the cells look very abnormal and divide often. The risk of recurrence, meaning that the cancer comes back, is highest in the first few years after diagnosis and then falls. TNBC is relatively more common in younger women, in Black women and in people who inherit a harmful *BRCA1* variant."
+   ]},
+  {"heading": "A group, not one disease",
+   "body": [
+    "Sorting tumors by gene expression gives a different set of names. **Basal-like** is one of them. These tumors express genes typical of the basal, or outer, layer of the breast duct, such as keratins 5, 14 and 17. The name describes the expression pattern. It does not prove that the cancer began in a basal cell.",
+    "Most TNBCs are basal-like and most basal-like tumors are triple-negative, but the two groups are not the same. One is defined by three clinical tests, the other by the activity of many genes.",
+    "The rest of TNBC is varied. Some tumors express the androgen receptor and keep luminal features, like the inner layer of the duct. Some are **metaplastic**, with areas that look squamous, spindle-shaped (long and tapered) or even like cartilage. A few rare types, such as adenoid cystic carcinoma of the breast, usually grow slowly despite being triple-negative."
+   ]},
+  {"heading": "Why it is studied with immune cells",
+   "body": [
+    "On average, TNBC contains more lymphocytes than ER-positive, HER2-negative breast cancer. Patients whose tumors hold more of them tend to do better. Drugs that release the brakes on T cells, given with chemotherapy, are part of treatment for some patients.",
+    "The average hides a wide range. One TNBC is packed with T cells, another holds them at its edge, and a third has almost none. Those differences are spatial, which is why TNBC is a natural subject for spatial biology."
+   ]}
+ ],
+ "figure": {"type": "steps", "title": "How a tumor earns the name",
+  "items": [
+   {"glyph": "tumor", "name": "Find the invasive cancer", "note": "Receptors are read in invasive tumor cells, not in normal ducts or stroma."},
+   {"glyph": "antibody", "name": "Stain for ER and PR", "note": "Look in the nucleus. Under 1 percent of tumor nuclei stained is negative.", "markers": ["ESR1", "PGR"]},
+   {"glyph": "receptor", "name": "Stain for HER2", "note": "Look at the membrane. 0 or 1+ is negative, 3+ is positive.", "markers": ["ERBB2"]},
+   {"glyph": "dna", "name": "Settle a 2+", "note": "Count HER2 gene copies by ISH. Not amplified means negative."},
+   {"glyph": "tumor", "name": "Three negatives", "note": "Triple-negative. The next question is which kind.", "markers": ["KRT5", "EGFR", "AR"]}
+  ]},
+ "on_your_slide": [
+  "TNBC often shows broad sheets or nests of large, irregular tumor cells, many dividing cells and areas of dead tissue called necrosis. The border may look rounded and pushing. Lymphocytes often gather in the stroma. None of this is proof, because ER-positive and HER2-positive tumors can look similar.",
+  "Expect some ESR1 and PGR on a triple-negative slide. Normal ducts and lobules trapped near the tumor contain ER-positive luminal cells. Pathologists use them as a built-in control: if the normal cells stain and the tumor does not, the negative result can be trusted more.",
+  "Do not call receptor status from transcript counts. The cutoffs belong to protein and gene-copy tests. Some ERBB2 RNA is normal in breast epithelium and is common in TNBC. Take the status from the pathology report, then use the panel to ask what kind of TNBC it is."
+ ],
+ "markers": [
+  {"name": "ER", "gene": "ESR1", "marks": "Hormone-responsive breast cancers and some normal luminal cells", "watch_out": "A nuclear stain. Poor tissue fixation can cause a false negative."},
+  {"name": "PR", "gene": "PGR", "marks": "Most ER-positive cancers and some normal luminal cells", "watch_out": "Can be absent when ER is present. PR-negative alone does not make a tumor triple-negative."},
+  {"name": "HER2", "gene": "ERBB2", "marks": "Membrane of HER2-amplified cancers, very strongly", "watch_out": "Low levels are normal in epithelium. Presence is not the same as HER2 positive."},
+  {"name": "Keratin 5", "gene": "KRT5", "marks": "Many basal-like tumors", "watch_out": "Also in normal myoepithelial cells, some normal luminal cells and squamous epithelium."},
+  {"name": "EGFR", "gene": "EGFR", "marks": "Many basal-like tumors", "watch_out": "Not specific to breast. Common in lung and squamous cancers, and present in many normal epithelia."},
+  {"name": "Androgen receptor", "gene": "AR", "marks": "A subset of TNBC with luminal features", "watch_out": "Even more common in ER-positive cancers, so it does not identify TNBC."}
+ ],
+ "cards": [
+  {"q": "Which three receptors are negative in TNBC?", "a": "Estrogen receptor (ER), progesterone receptor (PR) and HER2."},
+  {"q": "Where in the cell do you read ER, PR and HER2 staining?", "a": "ER and PR in the nucleus. HER2 at the cell membrane."},
+  {"q": "Below what cutoff is ER called negative?", "a": "When fewer than 1 percent of invasive tumor cell nuclei stain."},
+  {"q": "What happens when HER2 IHC is 2+?", "a": "The result is uncertain. ISH checks whether the HER2 gene is amplified."},
+  {"q": "Are TNBC and basal-like the same thing?", "a": "No. They overlap heavily, but TNBC is defined by three clinical tests and basal-like by gene expression."},
+  {"q": "Why might you see ESR1 on a true TNBC slide?", "a": "Normal ducts and lobules near the tumor contain ER-positive luminal cells."},
+  {"q": "How do lymphocyte numbers in TNBC compare with ER-positive, HER2-negative cancer?", "a": "Higher on average, but they vary widely from tumor to tumor."}
+ ],
+ "quiz": [
+  {"q": "An invasive breast cancer has 0 percent ER, 0 percent PR and HER2 IHC 2+. ISH shows no amplification. How is it classified?", "options": ["HER2 positive", "Triple-negative", "ER low positive", "It cannot be classified"], "answer": 1, "why": "A 2+ score is uncertain until ISH. Without amplification the tumor is HER2 negative, and ER and PR are also negative."},
+  {"q": "An invasive breast cancer shows ER staining in 5 percent of tumor nuclei. How is ER reported?", "options": ["ER negative", "ER equivocal, so ISH is needed", "HER2 low", "ER low positive"], "answer": 3, "why": "Staining in 1 to 10 percent of tumor nuclei is ER low positive. Negative means under 1 percent, and ISH is used for HER2."},
+  {"q": "Which statement about TNBC and basal-like breast cancer is correct?", "options": ["They are two names for one group", "They never overlap", "They overlap heavily but are defined in different ways", "Basal-like is defined by HER2 amplification"], "answer": 2, "why": "TNBC is defined by three clinical tests and basal-like by gene expression. Most tumors in one group are in the other, but not all."},
+  {"q": "On a TNBC slide, ESR1 signal appears only in a small, normal-looking duct with an intact myoepithelial layer. What is the best explanation?", "options": ["The pathology report must be wrong", "It is a normal duct next to the tumor", "The tumor has become ER positive", "T cells are expressing ESR1"], "answer": 1, "why": "Normal ducts contain ER-positive luminal cells, and the intact myoepithelial layer shows that this duct is not invasive cancer."},
+  {"q": "Why do drugs that block estrogen signaling usually do little in TNBC?", "options": ["The tumor cells lack meaningful ER", "The tumor has too many T cells", "HER2 pumps the drugs out of the cell", "The drugs cannot reach breast tissue"], "answer": 0, "why": "These drugs work on tumors that rely on ER signaling. A triple-negative tumor is ER negative, so there is little to block."}
+ ],
+ "read_more": [
+  {"book": "Robbins and Cotran Pathologic Basis of Disease", "topic": "The breast: carcinoma, molecular subtypes, prognostic and predictive factors"},
+  {"book": "Weinberg, The Biology of Cancer", "topic": "Breast cancer subtypes defined by gene expression"}
+ ]
+}

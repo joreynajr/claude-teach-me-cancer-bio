@@ -1,0 +1,234 @@
+{
+ "number": 4,
+ "slug": "normal-to-invasive",
+ "title": "From normal to invasive",
+ "dek": "One thin sheet of protein separates a lesion that stays put from a cancer that can spread. Here are the steps up to it and across it.",
+ "module": "reading-tissue",
+ "key_idea": "A carcinoma is invasive once its cells have crossed the basement membrane into the stroma. Before that, however abnormal the cells look, it is in situ and has almost no way to spread.",
+ "sections": [
+  {
+   "heading": "Steps before cancer",
+   "body": [
+    "Carcinomas often arise through a series of changes in an epithelium. Pathologists name the changes by what they can see.",
+    {
+     "list": [
+      "**Hyperplasia** means more cells than normal. The cells still look ordinary. It can be a healthy response, as in the breast during pregnancy.",
+      "**Atypia** means cells look abnormal. Often the nuclei are large, dark or uneven. In atypical ductal hyperplasia of the breast the sign is subtler: the cells are oddly uniform and form rigid patterns. In squamous and some other epithelia, abnormal cells in a disordered layer are called **dysplasia**.",
+      "**Carcinoma in situ** means the cells look malignant but are still confined by the basement membrane. *In situ* is Latin for in place.",
+      "**Invasive carcinoma** means they have broken through it."
+     ]
+    },
+    "This is not a ladder that every lesion climbs. In the breast, common hyperplasia without atypia adds only a little risk and is usually not a step toward cancer. Many atypical and in situ lesions never become invasive, and some invasive cancers show no trace of an earlier step. Read the sequence as rising risk, not as a schedule."
+   ]
+  },
+  {
+   "heading": "Why the basement membrane matters",
+   "body": [
+    "Epithelium normally has no vessels of its own. Blood vessels and **lymphatic vessels**, which drain tissue fluid to small immune organs called lymph nodes, run in the stroma. A cancer cell held inside the basement membrane therefore has no direct route out. Once it reaches the stroma, it can find one.",
+    "In **ductal carcinoma in situ (DCIS)** of the breast, tumor cells partly or completely fill the duct, but the outer ring of myoepithelial cells and the basement membrane still surround them. In invasive breast carcinoma, that ring is gone and tumor cells touch the stroma directly.",
+    "Crossing takes work. Cells often loosen their grip on each other, attach to the matrix, and move through gaps cut by enzymes. Nearby fibroblasts and macrophages supply many of those enzymes. The stroma often responds by laying down dense collagen, a reaction called **desmoplasia**. It is why many breast cancers feel hard.",
+    "Invasion is what makes **metastasis**, the growth of tumor at a distant site, possible. It does not make it certain."
+   ]
+  },
+  {
+   "heading": "How tumors get their names",
+   "body": [
+    "A **benign** tumor stays where it started. A **malignant** tumor can invade and spread. Many benign tumors simply end in *-oma*: an adenoma is glandular, a lipoma is fat. There are famous exceptions, because melanoma and lymphoma are both malignant.",
+    "Lesson 1 separated carcinoma from sarcoma. The rest of the name tells you what the cells are trying to build.",
+    {
+     "list": [
+      "**Adenocarcinoma** typically forms glands or makes mucin, the main protein of mucus. Nearly all breast cancers belong here, even those with few visible glands, because they arise from glandular epithelium. It is the most common type of lung cancer.",
+      "**Squamous cell carcinoma** makes keratin or has the visible cell-to-cell bridges of squamous epithelium. It is common in the lung, even though normal bronchi have no squamous lining. Smoke can first cause **metaplasia**, the replacement of one mature cell type by another.",
+      "**Sarcomas** are named for the tissue they resemble: liposarcoma for fat, leiomyosarcoma for smooth muscle. They rarely start in the breast or lung."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Grade and stage are different questions",
+   "body": [
+    "**Grade** asks how abnormal the tumor looks under the microscope. A low-grade tumor still resembles its parent tissue, which is called **well differentiated**. A high-grade tumor has lost that resemblance. In invasive breast cancer, the grade adds three scores: how much of the tumor forms tubules (small gland-like tubes), how uneven the nuclei are, and how many cells are dividing. Other organs use other systems.",
+    "**Stage** asks how far the cancer has gone. The usual system is **TNM**: T for the size and extent of the primary tumor, N for spread to nearby lymph nodes, M for distant metastasis. Pure DCIS is stage 0.",
+    "The two can disagree. A small tumor with no spread can be high grade, and a low-grade tumor can reach the lymph nodes. Breast staging can also combine TNM with grade and receptor status (which growth-related receptors the tumor carries, covered in lesson 7), so check which kind of stage your table holds."
+   ]
+  }
+ ],
+ "figure": {
+  "type": "steps",
+  "title": "A breast duct in five states",
+  "items": [
+   {
+    "glyph": "myoepithelial",
+    "name": "Normal",
+    "note": "One luminal layer, one myoepithelial layer, an intact basement membrane.",
+    "markers": [
+     "KRT8",
+     "TP63",
+     "MYH11"
+    ]
+   },
+   {
+    "glyph": "ducthyper",
+    "name": "Hyperplasia",
+    "note": "Extra cells pile up inside the duct. They look ordinary and vary in shape."
+   },
+   {
+    "glyph": "ductatypia",
+    "name": "Atypical hyperplasia",
+    "note": "Oddly uniform cells form rigid, regular patterns, but only over a small area."
+   },
+   {
+    "glyph": "ductinsitu",
+    "name": "Carcinoma in situ",
+    "note": "Malignant cells grow inside the duct. Myoepithelium and basement membrane still surround them.",
+    "markers": [
+     "TP63",
+     "MYH11",
+     "COL4A1"
+    ]
+   },
+   {
+    "glyph": "ductinvasive",
+    "name": "Invasive carcinoma",
+    "note": "The ring is gone. Tumor cells sit directly in the stroma."
+   }
+  ]
+ },
+ "on_your_slide": [
+  "In breast tissue, look for a ring. A keratin-positive island with a rim of TP63 or MYH11 cells is usually normal, hyperplastic or in situ. An island with no rim at all is probably invasive. Label DCIS and invasive regions separately before measuring anything, because an immune cell beside a DCIS duct is on the far side of a barrier that an invasive nest lacks.",
+  "Three things will fool you. The rim can be thin and broken around DCIS, so one gap is not proof of invasion. A single section can miss an invasive spot just above or below it. And the ring test is for the breast: alveoli in the lung have no myoepithelial cells, so there pathologists rely on growth pattern and stromal reaction. The final call belongs to a pathologist reading an H&E, the standard purple and pink stain."
+ ],
+ "markers": [
+  {
+   "name": "p63",
+   "gene": "TP63",
+   "marks": "Nuclei of breast myoepithelial cells, airway basal cells and squamous cells",
+   "watch_out": "Also positive in squamous carcinoma cells and in some other tumors, so location matters."
+  },
+  {
+   "name": "Smooth muscle myosin heavy chain",
+   "gene": "MYH11",
+   "marks": "Myoepithelial cells and smooth muscle",
+   "watch_out": "Vessel walls are positive too. It is less often seen in activated fibroblasts than alpha-SMA is."
+  },
+  {
+   "name": "Collagen IV",
+   "gene": "COL4A1",
+   "marks": "Basement membrane, by protein",
+   "watch_out": "It also surrounds vessels, fat cells and smooth muscle, and some invasive nests lay down patches of it."
+  },
+  {
+   "name": "Keratin 5",
+   "gene": "KRT5",
+   "marks": "Basal, myoepithelial and squamous cells",
+   "watch_out": "Patchy in ordinary breast hyperplasia, and positive in many triple-negative breast cancers, the subject of lesson 7."
+  },
+  {
+   "name": "Ki-67",
+   "gene": "MKI67",
+   "marks": "Cells in the division cycle",
+   "watch_out": "Shows proliferation, not malignancy. Normal and immune cells divide too."
+  }
+ ],
+ "cards": [
+  {
+   "q": "What single event turns carcinoma in situ into invasive carcinoma?",
+   "a": "Tumor cells cross the basement membrane into the stroma."
+  },
+  {
+   "q": "Hyperplasia or atypia: which one means the cells look abnormal?",
+   "a": "Atypia. Hyperplasia only means there are more cells than normal."
+  },
+  {
+   "q": "Why can carcinoma in situ hardly ever metastasize?",
+   "a": "Its cells are still inside the epithelium, which has no blood or lymphatic vessels to carry them away."
+  },
+  {
+   "q": "Which two structures still surround the tumor cells in DCIS?",
+   "a": "The myoepithelial layer and the basement membrane."
+  },
+  {
+   "q": "What makes a carcinoma an adenocarcinoma?",
+   "a": "It typically forms glands or makes mucin. Nearly all breast cancers count, even those with few visible glands."
+  },
+  {
+   "q": "What is the difference between grade and stage?",
+   "a": "Grade is how abnormal the tumor looks. Stage is how far it has gone."
+  },
+  {
+   "q": "What do T, N and M stand for?",
+   "a": "The primary tumor's size and extent, spread to nearby lymph nodes, and distant metastasis."
+  },
+  {
+   "q": "What is desmoplasia?",
+   "a": "Dense, collagen-rich stroma that forms in response to an invading tumor."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "A breast duct is packed with malignant-looking cells. A continuous rim of TP63-positive, MYH11-positive cells surrounds it. What is it?",
+   "options": [
+    "Invasive carcinoma",
+    "Sarcoma",
+    "Metastasis",
+    "Carcinoma in situ"
+   ],
+   "answer": 3,
+   "why": "The cells look malignant, but the intact myoepithelial rim shows they are still confined to the duct."
+  },
+  {
+   "q": "A breast tumor is 1 cm across and has not spread. Its nuclei are very uneven, it forms no tubules, and many cells are dividing. How would you describe it?",
+   "options": [
+    "Low grade, low stage",
+    "High grade, low stage",
+    "Low grade, high stage",
+    "High grade, high stage"
+   ],
+   "answer": 1,
+   "why": "Tubules, nuclei and dividing cells set the grade, and here all three are at the bad end. Small size and no spread keep the stage low."
+  },
+  {
+   "q": "Which finding defines invasion in a breast carcinoma?",
+   "options": [
+    "Tumor cells in the stroma, beyond the basement membrane",
+    "A high share of Ki-67-positive cells",
+    "More than two layers of cells in a duct",
+    "Large, dark nuclei"
+   ],
+   "answer": 0,
+   "why": "Invasion is about location. Proliferation, extra layers and abnormal nuclei can all occur in lesions that are still in situ."
+  },
+  {
+   "q": "A lung tumor makes keratin and shows bridges between its cells. What is it called?",
+   "options": [
+    "Adenocarcinoma",
+    "Leiomyosarcoma",
+    "Squamous cell carcinoma",
+    "Lipoma"
+   ],
+   "answer": 2,
+   "why": "Keratin production and cell-to-cell bridges are the two features that define squamous differentiation. Adenocarcinoma would show glands or mucin."
+  },
+  {
+   "q": "Why does the myoepithelial ring test not work for tumors growing in lung alveoli?",
+   "options": [
+    "Lung tumors never invade",
+    "Normal alveoli have no myoepithelial cells",
+    "Alveoli have no basement membrane",
+    "Lung cancers do not express keratin"
+   ],
+   "answer": 1,
+   "why": "A missing ring means something only where a ring belongs. Alveoli do have a basement membrane, but they never had myoepithelial cells to lose."
+  }
+ ],
+ "read_more": [
+  {
+   "book": "Robbins and Cotran, Pathologic Basis of Disease",
+   "topic": "Neoplasia: nomenclature, dysplasia and carcinoma in situ, grading and staging; the breast"
+  },
+  {
+   "book": "Weinberg, The Biology of Cancer",
+   "topic": "Multi-step tumorigenesis; invasion and metastasis"
+  }
+ ]
+}

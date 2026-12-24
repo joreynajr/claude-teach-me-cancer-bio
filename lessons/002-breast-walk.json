@@ -1,0 +1,85 @@
+{
+ "number": 2,
+ "slug": "breast-walk",
+ "title": "A walk through the breast",
+ "dek": "Follow the breast from nipple to lobule, then outward from the lumen to the fat, and learn the two cell layers that every breast slide is read against.",
+ "module": "reading-tissue",
+ "key_idea": "Normal breast ducts and lobules have two epithelial layers: luminal cells facing the lumen, and myoepithelial cells beneath them, resting on the basement membrane. Finding both layers is the first step in reading breast tissue.",
+ "sections": [
+  {"heading": "A tree that ends in lobules",
+   "body": [
+    "Think of the breast epithelium as several trees that share one patch of ground. Each tree opens at the nipple through a large duct. Moving inward, the ducts branch and narrow until each fine branch ends in a **lobule**, a cluster of tiny rounded sacs called **acini**. Milk is made in the lobules, and the ducts carry it out. The hollow space inside a duct or acinus is the **lumen**.",
+    "The last stretch of duct together with its lobule is the **terminal duct lobular unit**, or **TDLU**. It is the working unit of the breast. It is also where most breast cancers are thought to begin, including most of those named ductal."
+   ]},
+  {"heading": "Two layers, two jobs",
+   "body": [
+    "From just inside the nipple down to the smallest acinus, the epithelium follows one plan: two layers of cells on a basement membrane.",
+    {"list": [
+     "**Luminal cells** form the inner layer. They are cuboidal (box-shaped) to columnar (tall) and face the lumen. In the lobules they make milk during breastfeeding. They carry keratins 8 and 18, and a scattered minority have estrogen receptor, the protein that senses the hormone estrogen, in the nucleus.",
+     "**Myoepithelial cells** form the outer layer. They are epithelial cells that contract like muscle, so they express both keratins and smooth muscle proteins. During breastfeeding the hormone oxytocin makes them squeeze milk toward the nipple. They also help build the basement membrane."
+    ]},
+    "Myoepithelial cells are also called **basal** cells, because they sit at the base of the epithelium. The layer is close to continuous in ducts. In lobules it is more like a basket, with gaps where luminal cells touch the basement membrane directly.",
+    "The basement membrane wraps around the outside of both layers. It is made mainly of type IV collagen and laminin, and it marks the border between epithelium and stroma."
+   ]},
+  {"heading": "Two kinds of stroma, then fat",
+   "body": [
+    "Step across the basement membrane of a lobule and you enter the **intralobular stroma**, the connective tissue between the acini. It is loose and delicate. It holds fibroblasts, capillaries and a normal sprinkling of immune cells, including lymphocytes (T and B cells), plasma cells (which make antibodies) and macrophages (which engulf debris and microbes). The capillaries matter because the epithelium has no vessels of its own.",
+    "Outside the lobule lies the **interlobular stroma**. It is denser, with thick collagen bundles and fewer cells. The larger ducts run through it. Mixed with it is fat, made of large round **adipocytes**, each filled by a single droplet of lipid.",
+    "So a normal lobule stands out even at low power. On a hematoxylin and eosin (H&E) stain, the standard pathology stain, nuclei are purple and most proteins pink. The lobule is a rounded cluster of small acini in pale, loose stroma, surrounded by pink collagen and empty-looking fat. The fat looks empty because routine processing dissolves the lipid."
+   ]},
+  {"heading": "The breast keeps changing",
+   "body": [
+    "Few organs change as much after birth. At puberty the ducts lengthen and branch, and lobules form. In pregnancy the lobules multiply and enlarge until they crowd out much of the stroma. After breastfeeding they shrink back, a process called **involution**.",
+    "With age, and especially after menopause, lobules shrink again and become fewer. Their loose stroma is replaced by denser collagen, and fat usually takes up more of the breast.",
+    "This means there is no single normal breast. Age, pregnancy history and hormones all change how much epithelium, collagen and fat you should expect. Two normal samples can differ greatly in cell proportions with nothing wrong in either."
+   ]},
+  {"heading": "Why this map matters",
+   "body": [
+    "Hold on to the order from inside to outside: lumen, luminal cells, myoepithelial cells, basement membrane, stroma. Breast cancers are described by how they break that order. Which layers are still there, and which cells have crossed into the stroma, are the questions a pathologist asks first."
+   ]}
+ ],
+ "figure": {"type": "layers", "title": "From the lumen of a lobule outward",
+  "items": [
+   {"glyph": "luminal", "name": "Luminal cells", "note": "The inner layer, facing the lumen. They make milk in the lobules.", "markers": ["KRT8", "KRT18", "GATA3"]},
+   {"glyph": "myoepithelial", "name": "Myoepithelial cells", "note": "The outer layer. Thin, contractile and still epithelial.", "markers": ["TP63", "MYH11", "ACTA2"]},
+   {"glyph": "membrane", "name": "Basement membrane", "note": "A thin sheet of type IV collagen and laminin. The border with stroma.", "markers": ["COL4A1"]},
+   {"glyph": "fibroblast", "name": "Intralobular stroma", "note": "Loose tissue between acini, with capillaries and resident immune cells.", "markers": ["VIM", "PTPRC"]},
+   {"glyph": "collagen", "name": "Interlobular stroma", "note": "Dense collagen between lobules, with fewer cells.", "markers": ["COL1A1"]},
+   {"glyph": "adipocyte", "name": "Fat", "note": "Large cells, each filled by one lipid droplet.", "markers": ["PLIN1"]}
+  ]},
+ "on_your_slide": [
+  "Look for a ring within a ring. A normal duct or acinus shows KRT8 on the inside and a thin rim of p63 or smooth muscle myosin on the outside. KRT14 marks that rim well in ducts, but in lobules it is often in luminal cells instead. A small vessel can also have an ACTA2-positive ring, but it surrounds CD31-positive endothelium and has no keratin.",
+  "Myoepithelial cells are thin and pressed against their neighbors, so segmentation, the software step that draws a mask around each cell, often merges the two layers. A cell that seems to express KRT8, p63 and ACTA2 together is often one luminal and one myoepithelial cell sharing a mask. Check the image before you name a new cell type.",
+  "Fat is undercounted. An adipocyte is large, its cytoplasm is a thin rim, and its nucleus is often outside the section. Methods that start from nuclei may show an empty region where there is really a field of fat cells."
+ ],
+ "markers": [
+  {"name": "Keratin 8/18", "gene": "KRT8, KRT18", "marks": "Luminal cells, and simple epithelia in most organs", "watch_out": "Not specific to breast. Most breast cancers keep it, so it does not separate normal from tumor."},
+  {"name": "GATA3", "gene": "GATA3", "marks": "Nuclei of luminal cells and many breast cancers", "watch_out": "Also in T cells and in the lining of the bladder. Often weaker or lost in triple-negative breast cancer (TNBC)."},
+  {"name": "Estrogen receptor", "gene": "ESR1", "marks": "Nuclei of a scattered minority of normal luminal cells", "watch_out": "Patchy is normal. The fraction shifts with age and the menstrual cycle."},
+  {"name": "p63", "gene": "TP63", "marks": "Nuclei of myoepithelial cells", "watch_out": "It stains nuclei only, so the rim looks dotted. Also in basal cells of skin and airway."},
+  {"name": "Smooth muscle myosin", "gene": "MYH11", "marks": "Cytoplasm of myoepithelial cells", "watch_out": "Also in vessel walls. Less often seen in activated fibroblasts than alpha-SMA is."},
+  {"name": "Keratin 5 and 14", "gene": "KRT5, KRT14", "marks": "Myoepithelial cells, most reliably in ducts", "watch_out": "In lobules, luminal cells often carry them and the myoepithelial layer may stain weakly."},
+  {"name": "Collagen IV", "gene": "COL4A1", "marks": "Basement membranes", "watch_out": "Also surrounds vessels, fat cells and smooth muscle. RNA marks the cells making it, not the sheet itself."},
+  {"name": "Perilipin-1", "gene": "PLIN1", "marks": "The surface of the lipid droplet in adipocytes", "watch_out": "Appears as a thin rim that is easily assigned to a neighboring cell."}
+ ],
+ "cards": [
+  {"q": "What is a TDLU?", "a": "The terminal duct lobular unit: the last stretch of duct plus its lobule. Most breast cancers are thought to start there."},
+  {"q": "What are the two epithelial layers of a breast duct, from inside to outside?", "a": "Luminal cells, then myoepithelial cells."},
+  {"q": "What do myoepithelial cells do?", "a": "They contract to push milk along, and they help build the basement membrane."},
+  {"q": "Which two proteins mainly build the basement membrane?", "a": "Type IV collagen and laminin."},
+  {"q": "How does intralobular stroma differ from interlobular stroma?", "a": "Intralobular stroma is loose, with more cells and resident immune cells. Interlobular stroma is dense collagen with fewer cells."},
+  {"q": "Name three markers of myoepithelial cells.", "a": "Any three of p63 (TP63), smooth muscle myosin (MYH11), alpha-SMA (ACTA2), KRT5 and KRT14."},
+  {"q": "What happens to lobules after menopause?", "a": "They shrink and become fewer. Their loose stroma turns denser, and fat usually takes up more of the breast."}
+ ],
+ "quiz": [
+  {"q": "You start in the lumen of a normal breast duct and move outward. What do you meet, in order?", "options": ["Myoepithelial cells, luminal cells, basement membrane, stroma", "Luminal cells, basement membrane, myoepithelial cells, stroma", "Basement membrane, luminal cells, myoepithelial cells, stroma", "Luminal cells, myoepithelial cells, basement membrane, stroma"], "answer": 3, "why": "Luminal cells face the lumen and myoepithelial cells lie beneath them. The basement membrane is outside both, so both layers are epithelium."},
+  {"q": "Where are most breast cancers thought to begin?", "options": ["In the large ducts at the nipple", "In the terminal duct lobular unit", "In the interlobular stroma", "In the fat"], "answer": 1, "why": "Most breast carcinomas, whether named ductal or lobular, are thought to arise in the TDLU."},
+  {"q": "A thin cell at the outer edge of a duct has KRT14 in its cytoplasm, p63 in its nucleus and smooth muscle myosin. What is it?", "options": ["A myoepithelial cell", "A pericyte", "A luminal cell", "A fibroblast"], "answer": 0, "why": "Keratin and p63 show it is a basal epithelial cell, and the myosin shows it can contract. Pericytes and fibroblasts lack keratin and p63."},
+  {"q": "In a normal lobule, your data show many cells positive for KRT8, p63 and ACTA2 at once. What should you check first?", "options": ["Whether the tissue is really lung", "Whether the donor was breastfeeding", "Whether segmentation merged luminal and myoepithelial cells", "Whether the cells are adipocytes"], "answer": 2, "why": "The two layers are pressed together and myoepithelial cells are thin, so one mask often picks up signal from both."},
+  {"q": "You see a few lymphocytes and plasma cells in the loose stroma of an otherwise normal lobule. What does this suggest?", "options": ["Invasive cancer", "A lymphoma", "A normal finding", "Tissue from a lymph node"], "answer": 2, "why": "Intralobular stroma normally holds a sprinkling of immune cells. Their presence alone is not a sign of disease."}
+ ],
+ "read_more": [
+  {"book": "Junqueira's Basic Histology", "topic": "Mammary glands"},
+  {"book": "Robbins and Cotran Pathologic Basis of Disease", "topic": "The breast: normal structure and life cycle changes"}
+ ]
+}

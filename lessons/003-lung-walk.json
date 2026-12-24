@@ -1,0 +1,89 @@
+{
+ "number": 3,
+ "slug": "lung-walk",
+ "title": "A walk through the lung",
+ "dek": "Follow a breath from bronchus to alveolus. The wall loses its cartilage and glands, then nearly everything else, and the cells change with it.",
+ "module": "reading-tissue",
+ "key_idea": "The lung lining is one continuous epithelium that thins as you go deeper, from tall ciliated cells in the bronchi to flat cells in the alveoli. The structure of the wall tells you where you are, and that tells you which cells to expect.",
+ "sections": [
+  {"heading": "Two zones, one lining",
+   "body": [
+    "The airways branch again and again, like a tree. **Bronchi** divide into **bronchioles**, and bronchioles lead to **alveoli**, the tiny air sacs. The bronchi and most bronchioles carry air but exchange no gas, so together they are the **conducting zone**. Beyond them is the **respiratory zone**, where gas passes between air and blood.",
+    "One epithelium lines the whole route without a break. It changes because the job changes: clean and move air at the top, let gas through at the bottom."
+   ]},
+  {"heading": "The bronchus: a tube that cleans air",
+   "body": [
+    "A bronchus has a thick wall. Outside its epithelium come connective tissue, smooth muscle, glands that secrete mucus, and plates of cartilage that hold the tube open.",
+    "Its epithelium is **pseudostratified**: every cell touches the basement membrane, but the nuclei sit at different heights, so it looks like several layers. The main cells are:",
+    {"list": [
+     "**Ciliated cells**, tall cells whose beating, hair-like cilia sweep mucus up toward the throat.",
+     "**Goblet cells**, which release mucus that traps dust and microbes.",
+     "**Basal cells**, small cells sitting low on the basement membrane. They are stem cells that replace the others. Unlike the basal cells of the breast, they do not contract."
+    ]},
+    "Rare **neuroendocrine cells** are also scattered here. They release hormones and other signals."
+   ]},
+  {"heading": "The bronchiole: the wall gets simpler",
+   "body": [
+    "Bronchioles are narrow, usually 1 mm across or less. They have **no cartilage and no glands**. That is how you tell one from a bronchus. What stands out in the wall is smooth muscle, which can narrow the tube.",
+    "The epithelium gets lower, from columnar to cuboidal. Goblet cells become rare and basal cells become fewer. In their place come **club cells**, dome-topped cells without cilia. They secrete protective proteins and can divide to repair the lining.",
+    "The **terminal bronchiole** is the last airway that only conducts air. After it comes the **respiratory bronchiole**, which has alveoli opening straight from its wall. It leads into alveolar ducts, and then to clusters of alveoli."
+   ]},
+  {"heading": "The alveolus: almost no wall at all",
+   "body": [
+    "An alveolus is lined by two kinds of epithelial cell, also called **pneumocytes**.",
+    {"list": [
+     "**Type I cells** are extremely thin and wide. They cover about 95% of the surface, and gas crosses them.",
+     "**Type II cells** are cuboidal and often sit at the corners. They outnumber type I cells but cover only about 5% of the surface. They make **surfactant**, a film of lipid and protein that stops alveoli from collapsing. They also divide to replace type I cells after injury."
+    ]},
+    "On the other side of the type I cell is a capillary. At the thinnest spots their basement membranes are fused, and air and blood are separated by less than a micrometer. The walls between alveoli also hold elastic fibers and a few fibroblasts.",
+    "**Alveolar macrophages** are immune cells that live on the air side, on top of the epithelium. They swallow dust, microbes and used surfactant. In smokers and city dwellers they often contain dark particles."
+   ]},
+  {"heading": "Why position matters for cancer",
+   "body": [
+    "Each region has its own cells, and lung cancers partly follow that map. Squamous cell carcinoma, whose cells resemble those of skin, and small cell carcinoma more often arise centrally, in or near the larger bronchi. Small cell carcinoma also has neuroendocrine features, like the rare cells of the bronchial lining. Adenocarcinomas, the gland-forming type, more often arise in the outer lung, among small airways and alveoli. These are tendencies, not rules."
+   ]}
+ ],
+ "figure": {"type": "steps", "title": "How the wall changes on the way down",
+  "items": [
+   {"glyph": "ciliated", "name": "Bronchus", "note": "Tall ciliated, goblet and basal cells. Smooth muscle, glands and cartilage in the wall.", "markers": ["FOXJ1", "MUC5AC", "KRT5"]},
+   {"glyph": "muscle", "name": "Bronchiole", "note": "No cartilage, no glands. Smooth muscle stands out. Goblet cells become rare.", "markers": ["FOXJ1", "ACTA2"]},
+   {"glyph": "cuboidal", "name": "Terminal bronchiole", "note": "Low epithelium with many club cells. The last airway that only conducts.", "markers": ["SCGB1A1"]},
+   {"glyph": "pneumocyte2", "name": "Respiratory bronchiole", "note": "Cuboidal lining interrupted by alveoli. Gas exchange begins.", "markers": ["SCGB1A1", "SFTPC"]},
+   {"glyph": "pneumocyte1", "name": "Alveolus", "note": "Flat type I cells, cuboidal type II cells, and capillaries just beneath.", "markers": ["AGER", "SFTPC", "PECAM1"]}
+  ]},
+ "on_your_slide": [
+  "Place yourself by the wall before you name the cells. Cartilage or glands mean bronchus. A small airway with muscle but neither of those is a bronchiole. A lace of thin walls around open space is alveolar tissue. A muscular vessel beside an airway is usually a branch of the pulmonary artery, which travels with it.",
+  "Type I cells are easy to lose. Each one is a wide, thin sheet, so much of its signal lies far from its nucleus and within a micrometer of a capillary. Masks grown out from nuclei often mix AGER with endothelial PECAM1. Lung that was not inflated before fixing also collapses, which makes normal walls look thick and crowded.",
+  "Two more traps sit near tumors. Normal type II cells near or trapped within a tumor can enlarge and multiply, and they share markers with many adenocarcinomas: surfactant genes and TTF-1, a nuclear protein used as a lung marker. Alveolar macrophages swallow surfactant, so they can stain for proteins they did not make."
+ ],
+ "markers": [
+  {"name": "FOXJ1", "gene": "FOXJ1", "marks": "Ciliated cells", "watch_out": "A nuclear protein, so it will not outline the cell. Ciliated cells in other organs have it too."},
+  {"name": "Mucin 5AC", "gene": "MUC5AC", "marks": "Goblet cells of the airway surface", "watch_out": "Also in normal stomach lining and some adenocarcinomas."},
+  {"name": "Keratin 5", "gene": "KRT5", "marks": "Basal cells of the airway, along with p63", "watch_out": "Also in squamous epithelium, squamous carcinoma and breast myoepithelium."},
+  {"name": "Club cell secretory protein", "gene": "SCGB1A1", "marks": "Club cells", "watch_out": "Secreted, so protein can spread. Some secretory cells in larger airways express it as well. In human respiratory bronchioles, many secretory cells have more SCGB3A2."},
+  {"name": "RAGE", "gene": "AGER", "marks": "Type I pneumocytes", "watch_out": "Strong in type I cells, but low levels occur in other cell types."},
+  {"name": "Surfactant protein C", "gene": "SFTPC", "marks": "Type II pneumocytes", "watch_out": "Very abundant RNA, so it often spills into neighboring cells. Some adenocarcinomas express it."},
+  {"name": "TTF-1", "gene": "NKX2-1", "marks": "Nuclei of type II cells and of many small airway cells", "watch_out": "Also in thyroid, most lung adenocarcinomas and most small cell carcinomas."},
+  {"name": "MARCO", "gene": "MARCO", "marks": "Alveolar macrophages", "watch_out": "Not exclusive to them. Read it together with CD68, a general macrophage marker, and position in the air space."}
+ ],
+ "cards": [
+  {"q": "What two wall structures does a bronchus have that a bronchiole lacks?", "a": "Cartilage and glands."},
+  {"q": "Which airway cells are the stem cells of the bronchial lining?", "a": "Basal cells. They sit on the basement membrane and express KRT5 and p63."},
+  {"q": "Where are club cells most common, and what marks them?", "a": "In the bronchioles, especially the smallest ones. SCGB1A1 marks them."},
+  {"q": "Type I or type II pneumocyte: which covers most of the alveolar surface?", "a": "Type I, about 95%. Type II cells are more numerous but cover only about 5%."},
+  {"q": "What are the two main jobs of type II pneumocytes?", "a": "They make surfactant, and they divide to replace type I cells after injury."},
+  {"q": "What separates air from blood at the thinnest part of an alveolus?", "a": "A type I cell, fused basement membranes and a capillary endothelial cell."},
+  {"q": "Where do alveolar macrophages live?", "a": "In the air space, on top of the epithelium, not inside the wall."}
+ ],
+ "quiz": [
+  {"q": "An airway on your slide has smooth muscle and a low ciliated epithelium, but no cartilage and no glands. What is it?", "options": ["A bronchiole", "A bronchus", "An alveolar duct", "A pulmonary artery"], "answer": 0, "why": "Losing cartilage and glands is what separates a bronchiole from a bronchus. Neither an artery nor an alveolar duct has a ciliated lining."},
+  {"q": "Which cell makes surfactant?", "options": ["Goblet cell", "Type I pneumocyte", "Type II pneumocyte", "Basal cell"], "answer": 2, "why": "Type II pneumocytes make and store surfactant. Goblet cells make mucus, and type I cells are specialized for gas exchange."},
+  {"q": "Bronchial epithelium is called pseudostratified. Why?", "options": ["It has several true layers of flat cells", "All its cells touch the basement membrane, but nuclei sit at different heights", "It lies on cartilage instead of a basement membrane", "Its surface cells have lost their nuclei"], "answer": 1, "why": "The nuclei at different heights imitate layers, yet every cell reaches the basement membrane, so it is a single layer."},
+  {"q": "In normal alveolar tissue, many segmented cells contain both AGER and PECAM1. What is the most likely reason?", "options": ["Type I cells normally turn into endothelium", "The tissue contains squamous carcinoma", "Alveolar macrophages make both", "Type I cells and capillaries are too close for the masks to separate"], "answer": 3, "why": "The two cells are extremely thin and pressed together, less than a micrometer apart, so one mask often captures signal from both."},
+  {"q": "Moving from bronchus to terminal bronchiole, what happens to goblet and club cells?", "options": ["Both increase", "Goblet cells increase and club cells decrease", "Goblet cells decrease and club cells increase", "Both disappear"], "answer": 2, "why": "Goblet cells become rare in small airways, where excess mucus could block the tube. Club cells become a main secretory cell there."}
+ ],
+ "read_more": [
+  {"book": "Junqueira's Basic Histology", "topic": "The respiratory system"},
+  {"book": "Robbins and Cotran Pathologic Basis of Disease", "topic": "The lung: normal structure"}
+ ]
+}

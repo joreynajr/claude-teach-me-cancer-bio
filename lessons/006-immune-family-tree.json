@@ -1,0 +1,93 @@
+{
+ "number": 6,
+ "slug": "immune-family-tree",
+ "title": "The immune family tree",
+ "dek": "Nearly every immune cell on your slide descends from one kind of stem cell. Learn the main branches and the first markers that tell them apart.",
+ "module": "reading-tissue",
+ "key_idea": "Immune cells split into a myeloid and a lymphoid branch. To name one, start with CD45, then ask a few yes-or-no marker questions in order, and never rest the answer on one marker.",
+ "sections": [
+  {"heading": "One stem cell, two branches",
+   "body": [
+    "Nearly all blood and immune cells descend from the **hematopoietic stem cell**. In adults it lives in the bone marrow, where it copies itself and also produces more specialized offspring. The first big fork gives two families.",
+    {"list": [
+     "The **lymphoid** branch makes T cells, B cells and natural killer (NK) cells. B cells that are activated can become **plasma cells**, which secrete antibodies.",
+     "The **myeloid** branch makes monocytes, neutrophils, eosinophils, basophils and mast cells. Red blood cells and platelets also come from this side of the tree."
+    ]},
+    "Most dendritic cells, which show fragments of proteins to T cells, are placed on the myeloid side too.",
+    "Birthplace is not always the training ground. T cell precursors leave the marrow and mature in the **thymus**, an organ in the upper chest. Monocytes leave the blood and can become macrophages in tissue. Some macrophages have another history: their ancestors settled in the organ before birth and renew themselves there.",
+    "Textbooks draw this as a neat tree with sharp forks. In reality, cells commit gradually, and some types can be reached by more than one path."
+   ]},
+  {"heading": "Innate and adaptive",
+   "body": [
+    "A second split is about how cells recognize trouble. An **antigen** is a molecule, often a piece of protein, that a T cell or an antibody can recognize specifically.",
+    "**Innate** immune cells use receptors that are inherited ready-made in the genome, with no rearranging of genes. They sense common signs of microbes, damage or stress, and they respond within minutes to hours. Neutrophils, macrophages, dendritic cells, mast cells and NK cells belong here.",
+    "**Adaptive** immune cells are T cells and B cells. Each one builds its own antigen receptor by cutting and rejoining gene segments, so the body holds millions of different ones. The few that match an antigen must multiply first, which takes days. Some then survive as long-lived memory cells.",
+    "The two splits do not line up perfectly. All myeloid immune cells are innate, but not all lymphoid cells are adaptive. NK cells are lymphoid by descent and innate by behavior."
+   ]},
+  {"heading": "What a CD number is",
+   "body": [
+    "CD stands for **cluster of differentiation**. In the 1980s, laboratories were making many antibodies against white blood cells and giving them private names. Workshops grouped the antibodies that bound the same molecule and gave each group a number.",
+    "The number is a catalog entry. It says nothing about function or importance, and neighbors in the list need not be related. CD proteins are not limited to immune cells either: CD31 marks endothelium, the lining of blood vessels.",
+    "The CD name and the gene name usually differ, and panels mix them. CD45 is PTPRC, CD20 is MS4A1 and CD56 is NCAM1."
+   ]},
+  {"heading": "The first gates",
+   "body": [
+    "A **gate** is a yes-or-no question about a marker, asked in a fixed order. The word comes from flow cytometry, which measures markers on single cells in fluid. The same logic works on tissue.",
+    {"list": [
+     "**CD45**: is it an immune cell? Carcinoma cells, fibroblasts and endothelium are negative.",
+     "**CD3**: is it a T cell? If so, CD4 and CD8 divide most T cells into two groups. CD4 cells are mostly **helper T cells**, which direct other immune cells. CD8 cells are mostly killers.",
+     "**CD20 or CD19**: is it a B cell? Plasma cells lose CD20 and are found with CD138.",
+     "**CD56 without CD3**: is it an NK cell?",
+     "**CD68 or CD14**: is it a macrophage or monocyte?",
+     "**CD66b**: is it a neutrophil or, less often, an eosinophil? **Tryptase** picks out mast cells."
+    ]},
+    "Order matters because later markers are shared. CD4 is the classic example. In humans, monocytes and macrophages carry it too, at a lower level than T cells. CD4 suggests a helper T cell only after CD3 has said T cell."
+   ]}
+ ],
+ "figure": {"type": "cast", "title": "Lymphoid cells first, then myeloid",
+  "items": [
+   {"glyph": "tcell", "name": "T cell", "note": "Lymphoid, adaptive. Matures in the thymus.", "markers": ["CD3E", "CD4", "CD8A"]},
+   {"glyph": "bcell", "name": "B cell", "note": "Lymphoid, adaptive. Can become a plasma cell.", "markers": ["MS4A1", "CD19"]},
+   {"glyph": "plasma", "name": "Plasma cell", "note": "The antibody factory. Its nucleus sits off to one side.", "markers": ["SDC1", "MZB1"]},
+   {"glyph": "nk", "name": "NK cell", "note": "Lymphoid but innate. No rearranged antigen receptor.", "markers": ["NCAM1", "NCR1"]},
+   {"glyph": "macrophage", "name": "Monocyte and macrophage", "note": "Myeloid, innate. Monocytes circulate; macrophages live in tissue and engulf debris.", "markers": ["CD68", "CD14"]},
+   {"glyph": "dendritic", "name": "Dendritic cell", "note": "Innate, mostly myeloid. Shows antigen to T cells. Macrophages share both of these markers.", "markers": ["ITGAX", "HLA-DRA"]},
+   {"glyph": "neutrophil", "name": "Neutrophil", "note": "Myeloid, innate. The most common white cell in adult blood; lobed nucleus.", "markers": ["CEACAM8", "MPO"]},
+   {"glyph": "mast", "name": "Mast cell", "note": "Myeloid, innate. Lives in tissue, packed with granules.", "markers": ["TPSAB1", "KIT"]}
+  ]},
+ "on_your_slide": [
+  "Shape gives you a first guess on a routine hematoxylin and eosin (H&E) stain. Lymphocytes are small, with a round dark nucleus and a thin rim of cytoplasm. Macrophages are larger and paler. Neutrophils have a lobed nucleus. But T cells, B cells and resting NK cells look alike, so telling them apart takes markers.",
+  "Expect impossible combinations. A cell that is CD3 and CD20 positive, or CD3 and CD68 positive, is usually two touching cells whose signals were assigned to one outline. Look at the image before you name a new cell type.",
+  "In RNA panels, a missing marker is weak evidence. Lymphocytes are small and yield few transcripts, so a true T cell can show no CD3E at all. Use several genes for each lineage."
+ ],
+ "markers": [
+  {"name": "CD45", "gene": "PTPRC", "marks": "Nearly all immune cells; the first gate", "watch_out": "Many plasma cells are low, so a strict CD45 gate can throw them away."},
+  {"name": "CD3", "gene": "CD3D, CD3E, CD3G", "marks": "T cells; part of the T cell receptor complex", "watch_out": "NK cells can hold CD3 epsilon inside the cell, though not on the surface."},
+  {"name": "CD20", "gene": "MS4A1", "marks": "B cells from late precursor stages to memory", "watch_out": "Lost when a B cell becomes a plasma cell."},
+  {"name": "CD138", "gene": "SDC1", "marks": "Plasma cells", "watch_out": "Also on normal epithelium and many carcinoma cells."},
+  {"name": "CD56", "gene": "NCAM1", "marks": "NK cells, when CD3 is negative", "watch_out": "Also on some T cells, on nerves and on neuroendocrine tumors such as small cell lung cancer."},
+  {"name": "CD68", "gene": "CD68", "marks": "Macrophages and monocytes", "watch_out": "A lysosome protein, not strictly specific. Other cells rich in lysosomes can stain."},
+  {"name": "CD66b", "gene": "CEACAM8", "marks": "Neutrophils", "watch_out": "Also on eosinophils. Mature neutrophils make little of the RNA."}
+ ],
+ "cards": [
+  {"q": "Which cell gives rise to all blood and immune lineages?", "a": "The hematopoietic stem cell, found in adult bone marrow."},
+  {"q": "Name the three main lymphoid cell types.", "a": "T cells, B cells (which can become plasma cells) and NK cells."},
+  {"q": "Of the three main lymphoid cell types, which is innate, not adaptive?", "a": "The NK cell. It has no rearranged antigen receptor."},
+  {"q": "Where do T cells mature?", "a": "In the thymus, after their precursors leave the bone marrow."},
+  {"q": "What does the number in a CD name tell you?", "a": "Only its place in a catalog of molecules. It says nothing about function."},
+  {"q": "Why gate on CD3 before CD4?", "a": "Human monocytes and macrophages also carry CD4. CD3 confirms that the cell is a T cell."},
+  {"q": "What does CD138 mark besides plasma cells?", "a": "Epithelial cells, including many carcinoma cells."},
+  {"q": "A segmented cell is positive for both CD3 and CD20. What is the likely reason?", "a": "A T cell and a B cell are touching, and their signals were assigned to one outline."}
+ ],
+ "quiz": [
+  {"q": "Which of these cells is lymphoid by descent but innate by behavior?", "options": ["Neutrophil", "B cell", "NK cell", "Macrophage"], "answer": 2, "why": "NK cells come from the lymphoid branch but use inherited receptors that are not rearranged. B cells are adaptive, and the other two are myeloid."},
+  {"q": "How do T and B cells come to have so many different antigen receptors?", "options": ["Each cell cuts and rejoins receptor gene segments", "Each cell inherits a different set of chromosomes", "They copy receptors from the microbes they meet", "They borrow receptors from macrophages"], "answer": 0, "why": "Rearranging gene segments during development gives each cell its own receptor. Innate cells do not do this."},
+  {"q": "A cell in the stroma is CD45 positive, CD3 negative, CD4 weakly positive and CD68 positive. What is it most likely to be?", "options": ["A helper T cell", "A macrophage", "A plasma cell", "A fibroblast"], "answer": 1, "why": "Human macrophages carry some CD4. Without CD3 it is not a T cell, and CD68 supports a macrophage."},
+  {"q": "A cell inside a tumor nest is CD138 positive, keratin positive and CD45 negative. What is the best call?", "options": ["Plasma cell", "B cell", "Mast cell", "Carcinoma cell"], "answer": 3, "why": "CD138 is also found on epithelium. Keratin and the position in a nest identify a carcinoma cell, whereas a plasma cell would lack keratin."},
+  {"q": "CD19 and CD20 have neighboring numbers. What does that tell you?", "options": ["They were given nearby catalog numbers", "They bind to each other", "They come from the same gene", "They have the same function"], "answer": 0, "why": "CD numbers are labels given out at workshops. Both proteins are found on B cells, but the numbers do not tell you that or anything about function."}
+ ],
+ "read_more": [
+  {"book": "Janeway's Immunobiology", "topic": "Basic concepts: origins of immune cells, innate and adaptive immunity; CD antigens appendix"},
+  {"book": "Abbas, Cellular and Molecular Immunology", "topic": "Cells and tissues of the immune system"}
+ ]
+}

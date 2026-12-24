@@ -1,0 +1,11 @@
+{
+  "name": "Slide a Day",
+  "tagline": "Cancer biology, one short lesson every morning",
+  "site_url": "https://joreynajr.github.io/claude-teach-me-cancer-bio/",
+  "repo_url": "https://github.com/joreynajr/claude-teach-me-cancer-bio",
+  "live": false,
+  "signup": {
+    "open": false,
+    "email_address": ""
+  }
+}
